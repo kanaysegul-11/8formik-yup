@@ -1,0 +1,42 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: rgb(22, 22, 22);
+    color: #fff;
+}
+
+.App {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+
+}
+
+form {
+    width: 500px;
+}
+
+input {
+    width: 100%;
+    padding: 5px;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    background-color: rgb(22, 22, 22);
+    border-bottom: 1px solid lightgray;
+    outline: none;
+}
+
+.divinput {
+    margin: 30px 0px;
+}
+
+
+.input-error {
+    font-size: 15px;
+    color: rgb(188, 77, 77);
+
+}
